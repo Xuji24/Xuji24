@@ -17,7 +17,7 @@
 - 🛠️ Comfortable across the stack — from database schema design to pixel-perfect, animated UI
 - 🤖 Increasingly working AI features (chatbots, resume/document analysis, AI-assisted workflows) into my projects
 - 🌱 Currently sharpening backend architecture, Supabase/PostgreSQL, and clean API design
-- 📫 Reach me at **principioangelo24@gmail.com**
+- 📫 Reach me at **principio.ap@gmail.com**
 
 ### 🧰 Tech Stack
 
