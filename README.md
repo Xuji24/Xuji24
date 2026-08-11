@@ -4,8 +4,8 @@
 
 ### Full-Stack Web Developer crafting fast, animated, well-engineered web experiences
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://principio.ap-portfolio.vercel.app)
-[![Email](https://img.shields.io/badge/Email-principioangelo24%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:principioangelo24@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://pa-whiskers.vercel.app)
+[![Email](https://img.shields.io/badge/Email-principio.ap%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:principio.ap@gmail.com)
 
 </div>
 
