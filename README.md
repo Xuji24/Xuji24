@@ -57,7 +57,7 @@
 | Project | Description | Stack |
 |---|---|---|
 | **[D-Creatives Booking App](https://d-creatives.online)** | AI-integrated booking platform with robust data management | Next.js, Node.js, TypeScript, Supabase, PostgreSQL |
-| **[StayQualifAI](https://stayqualifai.vercel.app/)** | AI-assisted job prep: resumes, interviews, upskilling | React, Node.js, Express, PostgreSQL, Supabase |
+| **[Boji-AI](https://boji-ai.vercel.app/)** | AI-assisted job prep: resumes, interviews, upskilling | React, Node.js, Express, PostgreSQL, Supabase |
 | **[ThesisIT](https://thesisit.vercel.app/)** | Thesis defense prep with AI feedback & document analysis | React, Vite, Express, TypeScript |
 | **PUP Edu Track** | Educational tracking system for students & faculty | C#, MySQL |
 
